@@ -43,3 +43,14 @@ A web application designed to help students explore colleges and universities ac
 
 ### 4. IPL Ticket Booking System
 A React-based application for viewing cricket matches, booking tickets, and checking booking history.
+## Collaboration Log
+
+**Partner Name:** Prashanthi
+
+**GitHub Username:** [@Prashanthi9611](https://github.com/Prashanthi9611)
+
+**What We Built:**
+Created a `greet()` function in Python that displays a welcome message. The code includes collaboration credit.
+
+**What I Learned:**
+I learned how to create and push commits to GitHub, use GitLens to track code changes, and document collaboration in a project README.
