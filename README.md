@@ -1,3 +1,31 @@
-# R25EI017
+# R25EI017 – My Engineering Portfolio
 
-This repository is created as part of my academic coursework to demonstrate my understanding of Git and GitHub. It serves as a space to organize and maintain my project files, document my learning progress, and practice version control. Through this activity, I aim to gain practical experience in creating repositories, writing documentation, and maintaining a meaningful commit history.
+Hello! I am a B.Tech student interested in software development, programming, and building practical applications. I enjoy exploring different technologies, improving my problem-solving skills, and learning how to turn ideas into functional projects.
+
+## Technical Interests
+
+- Programming: C, C++, Java, Python
+- Web Development: HTML, CSS, JavaScript, React
+- Tools: Visual Studio Code, Git, GitHub
+- Interests: Software development, web applications, and problem-solving
+
+## Projects
+
+### 1. Simple Line Editor in C
+A menu-driven text editor developed using C and linked lists. It supports inserting, deleting, displaying, saving, loading, and searching text.
+
+### 2. CineScope – Movie Discovery Application
+A React-based frontend project inspired by movie streaming platforms, featuring movie browsing and watchlist functionality.
+
+### 3. UniGlobe – College Search Application
+A team-based web application designed to help students explore colleges and universities across different countries.
+
+### 4. IPL Ticket Booking System
+A React-based application developed to explore match listings, ticket booking, and booking history.
+
+## Goals
+
+- Strengthen my programming and problem-solving skills.
+- Build practical projects using modern technologies.
+- Learn more about software development and version control.
+- Contribute to collaborative projects and continue improving as a developer.
