@@ -29,3 +29,17 @@ A React-based application developed to explore match listings, ticket booking, a
 - Build practical projects using modern technologies.
 - Learn more about software development and version control.
 - Contribute to collaborative projects and continue improving as a developer.
+
+## Projects
+
+### 1. Simple Line Editor
+A menu-driven text editor developed in C using a linked list. It supports inserting, deleting, displaying, saving, loading, and searching text.
+
+### 2. CineScope
+A React-based movie discovery application where users can browse movies and manage a watchlist.
+
+### 3. UniGlobe
+A web application designed to help students explore colleges and universities across different countries.
+
+### 4. IPL Ticket Booking System
+A React-based application for viewing cricket matches, booking tickets, and checking booking history.
